@@ -337,7 +337,7 @@ h1, h2, h3 { font-family: var(--font-display); color: var(--ink); line-height: 1
 }
 .doctor-card:hover .doc-photo img { transform: scale(1.06); }
 .doc-photo::after {
-  content: ; position: absolute; inset: auto 0 0 0; height: 45%;
+  content: ""; position: absolute; inset: auto 0 0 0; height: 45%;
   background: linear-gradient(to top, rgba(58,12,34,.55), transparent);
   pointer-events: none;
 }
