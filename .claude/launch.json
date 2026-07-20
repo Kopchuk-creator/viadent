@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "viadent-redesign",
+      "runtimeExecutable": "node",
+      "runtimeArgs": ["viadent/viadent-redesign/server.js"],
+      "port": 8137
+    }
+  ]
+}
