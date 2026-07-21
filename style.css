@@ -303,15 +303,20 @@ h1, h2, h3 { font-family: var(--font-display); color: var(--ink); line-height: 1
   background: radial-gradient(400px 260px at 80% 0%, rgba(255,255,255,.16), transparent 60%);
 }
 .tech-card .tc-icon {
-  position: relative; flex: none; width: 54px; height: 54px; margin-bottom: auto;
+  position: relative; flex: none; width: 54px; height: 54px;
   border-radius: 16px; display: grid; place-items: center;
   background: rgba(255,255,255,.14); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px);
 }
 .tech-card .tc-icon svg { width: 28px; height: 28px; }
-.tech-card > div { position: relative; margin-top: var(--s-4); }
+/* Fixed gap after the icon keeps every title on the same baseline across cards,
+   while .more is pushed to the bottom so the links stay aligned too. */
+.tech-card > div {
+  position: relative; margin-top: var(--s-4);
+  flex: 1; display: flex; flex-direction: column;
+}
 .tech-card h3 { color: #fff; font-size: 24px; margin-bottom: 10px; position: relative; }
 .tech-card p { position: relative; font-size: 15px; color: rgba(255,255,255,.78); margin-bottom: 18px; }
-.tech-card .more { position: relative; display: inline-flex; align-items: center; gap: 8px; font-weight: 600; font-size: 14.5px; color: var(--gold-400); }
+.tech-card .more { position: relative; margin-top: auto; align-self: flex-start; display: inline-flex; align-items: center; gap: 8px; font-weight: 600; font-size: 14.5px; color: var(--gold-400); }
 .tech-card .more svg { width: 17px; height: 17px; transition: transform .25s; }
 .tech-card:hover .more svg { transform: translateX(5px); }
 
