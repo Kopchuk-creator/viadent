@@ -2,11 +2,18 @@
 (function () {
   "use strict";
 
-  /* Sticky header */
+  /* Sticky header + hide the floating call button while the hero is on screen
+     (the hero already has its own "Зателефонувати" button). */
   var header = document.querySelector(".header");
+  var hero = document.querySelector(".hero");
   function onScroll() {
     if (window.scrollY > 30) header.classList.add("scrolled");
     else header.classList.remove("scrolled");
+
+    if (hero) {
+      var stillInHero = hero.getBoundingClientRect().bottom > 120;
+      document.body.classList.toggle("at-hero", stillInHero);
+    }
   }
   window.addEventListener("scroll", onScroll, { passive: true });
   onScroll();
